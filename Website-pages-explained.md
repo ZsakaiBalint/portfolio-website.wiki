@@ -16,7 +16,8 @@ All pages and all of their components must be responsive. Every page has the sam
    * Newsletter subscription option
 
 # Individual pages
-1. **Home page/Index page**: from the get-go, the user should know who am I, what my profession is and how I can help them/why this site exists.
+## 1. Home page/Index page
+From the get-go, the user should know who am I, what my profession is and how I can help them/why this site exists.
    * jumbotron section: contains name, image, profession and call to action button.
      Upon pressing the button, the page's view should move to the bottom of the page, where the contact form is (1.)
    * intorduction section: text next to image: what I do, what technologies I use, experience in the given field. Used technologies.
@@ -27,7 +28,7 @@ All pages and all of their components must be responsive. Every page has the sam
    * contact form section: the user can send an email to me. The form contains a name field, an email field, a message field, "I'm not a
      robot checkbox", send button.
 
-2. **About (me) page**:
+## 2. About (me) page
    * **longer introduction section**: 'WHAT PROBLEM DO I SOLVE AND WHY?' this section must be humane, story based and really short ~5 small paragraphs. 
      It should have some images as well. 
 
@@ -39,8 +40,7 @@ All pages and all of their components must be responsive. Every page has the sam
    * **testimonials and statistics of my work**: 'HOW WELL I SOLVE PROBLEMS?'
       * social proof
    
-
-3. **Individual project's page**: 
+## 3. Individual project's page
    * name as text
    * description as text
    * images and videos of the project in work
@@ -50,24 +50,27 @@ All pages and all of their components must be responsive. Every page has the sam
    * back to all projects button. = _On clicking this button, the user is redirected to the index page - projects section._
    * _If the user is logged in as an admin, they can edit the current project/delete it._
 
-4. **Blog page**: Here I list all books/blog pages that I read and are about the industry, what I learned from them.
+## 4. Blog page 
+Here I list all books/blog pages that I read and are about the industry, what I learned from them.
 Each blog post appears as a list item, and contains the name of the post, and a short description.
 _On clicking a blog post, the user is redirected to the page of the selected post._
 
-5. **Individual blog post's page**:
+## 5. Individual blog post's page
    * name of the blog post
    * categories of the blog post
    * content: text + images/videos
    * back to all blog posts button
    * _If the user is an admin, they can edit/delete the current blog post._
 
-6. **Login page**: This page is for seamless login without additional registration.
+## 6. Login page
+This page is for seamless login without additional registration.
    * two buttons as options: either login with google or facebook
    * checkbox for legal apporvement of storing the user's name and email address
    * _After login, the user is redirected to the home page, and the user's first name appears in the navbar instead of login.
 The login icon also changes to a user icon._
 
-7. **User profile page**: Here the user can see their personal information and modify it. 
+## 7. User profile page
+Here the user can see their personal information and modify it. 
 
    * full name in a text input
    * email address in a text input
