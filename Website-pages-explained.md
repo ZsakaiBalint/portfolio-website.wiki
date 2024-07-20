@@ -1,7 +1,6 @@
-# Pages
-
-## Text explanation of every page
 All pages and all of their components must be responsive. Every page has the same header and footer.
+
+# Header and footer
 * Header:
    * Home = redirects to the index page (1.)
    * About = redirects to about me page (2.)
@@ -16,7 +15,7 @@ All pages and all of their components must be responsive. Every page has the sam
    * Thanking the user for visiting the website
    * Newsletter subscription option
 
-Pages:
+# Individual pages
 1. **Home page/Index page**: from the get-go, the user should know who am I, what my profession is and how I can help them/why this site exists.
    * jumbotron section: contains name, image, profession and call to action button.
      Upon pressing the button, the page's view should move to the bottom of the page, where the contact form is (1.)
