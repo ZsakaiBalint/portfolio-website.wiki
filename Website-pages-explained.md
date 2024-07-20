@@ -29,7 +29,7 @@ From the get-go, the user should know who am I, what my profession is and how I 
      robot checkbox", send button.
 
 ## 2. About (me) page
-   * **longer introduction section**: 'WHAT PROBLEM DO I SOLVE AND WHY?' this section must be humane, story based and really short ~5 small paragraphs. 
+   * **longer introduction section**: Explains the following question: "What problem do I solve and why?" This section must be humane, story based and really short ~5 small paragraphs. 
      It should have some images as well. 
 
       * why do I do, what I do
@@ -37,7 +37,7 @@ From the get-go, the user should know who am I, what my profession is and how I 
       * I struggled with same problem I solve for others now
       * explaining the potential employer how I can help them, what they get for hiring me
 
-   * **testimonials and statistics of my work**: 'HOW WELL I SOLVE PROBLEMS?'
+   * **testimonials and statistics of my work** Explains the following question: "How well I solve the problem?"
       * social proof
    
 ## 3. Individual project's page
