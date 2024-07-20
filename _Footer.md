@@ -1,2 +1,2 @@
 Thank you for browsing the wiki!
-Any suggestions are welcome! 😃 
+Feel free to contact me about your suggestions! 😃 
