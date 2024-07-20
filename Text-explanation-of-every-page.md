@@ -24,7 +24,18 @@ Pages:
    * contact form section: the user can send an email to me. The form contains a name field, an email field, a message field, "I'm not a
      robot checkbox", send button.
 
-2. **About (me) page**: My goals, background, personality traits. Images of me.
+2. **About (me) page**:
+   * **longer introduction section**: 'WHAT PROBLEM DO I SOLVE AND WHY?' this section must be humane, story based and really short ~5 small paragraphs. 
+     It should have some images as well. 
+
+      * why do I do this
+      * what I fight for/against
+      * I struggled with same problem I solve for others now
+      * explaining customers how I can help them, what they get for hiring me
+
+   * **testimonials and statistics of my work**: 'HOW WELL I SOLVE PROBLEMS?'
+      * it's social proof that I'm not just making it up
+   
 
 3. **Individual project's page**: 
    * name as text
