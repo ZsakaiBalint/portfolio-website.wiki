@@ -1,6 +1,14 @@
 This is the plan of the database.
 
-You can modify it at: https://www.figma.com/design/rqbg7k3mDehAEhbKo0CJy9/database-plan?node-id=0-1&t=jgRa3UsgtVFemHcK-1
+You can modify it at: https://www.figma.com/design/rqbg7k3mDehAEhbKo0CJy9/database-plan?node-id=0-1&t=Z4c3YlpEtZEZmcGB-1
 
+Additional informations:
 
-![database_plan](https://github.com/user-attachments/assets/9998d1ce-9cc1-4994-b699-5f26aaeb2b34)
+* Indexes: add indexes on frequently queried fields like email in the User table, and author_id in the Post and Project tables to improve query performance.
+
+* Constraints: implement necessary constraints to maintain data integrity, such as UNIQUE for email in the User table.
+
+* Optional Fields: If we have optional fields, make sure to handle NULL values appropriately.
+
+![database_plan](https://github.com/user-attachments/assets/31283d64-55cb-42b7-bb8a-9c4996b1ea95)
+
