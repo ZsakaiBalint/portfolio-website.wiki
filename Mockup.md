@@ -11,3 +11,4 @@ The navbar in mobile view is a hamburger icon, with the same links, but they are
 
 ![header](https://github.com/user-attachments/assets/0105317d-0076-43dc-b29f-5818852abc13)
 
+# Footer
