@@ -6,7 +6,19 @@ You can edit it at: https://www.figma.com/design/NETvRabbEbTFXy5qDOnF5n/Wirefram
 
 # Header and footer
 
+* Header:
+
 The header contains the navbar (pink). The navbar has additional options when the user is an admin (blue).
 The navbar in mobile view is a hamburger icon, with the same links, but they are under each other.
 
-![header](https://github.com/user-attachments/assets/0105317d-0076-43dc-b29f-5818852abc13)
+![header](https://github.com/user-attachments/assets/bbe9bd9d-543d-406b-b0a2-ee010ac3ea3f)
+
+* Footer:
+
+The footer contains the following data:
+1. contact informations
+2. thank you text
+3. newsletter subscription
+
+![footer](https://github.com/user-attachments/assets/85432d50-f6cb-4cd3-801f-0567ea0c700d)
+
