@@ -20,6 +20,6 @@ The navbar in mobile view is a hamburger icon, with the same links, but they are
 
 ## 1. Home page/Index page
 
-* jumbotron section:
+* jumbotron section: the 'call to action button' jumps to the projects section, which is on the same page.
 
 ![home-jumbotron](https://github.com/user-attachments/assets/3860a813-a769-42e1-9202-1bc882daac94)
