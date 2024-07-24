@@ -19,3 +19,7 @@ The navbar in mobile view is a hamburger icon, with the same links, but they are
 # Individual pages
 
 ## 1. Home page/Index page
+
+* jumbotron section:
+
+![home-jumbotron](https://github.com/user-attachments/assets/3860a813-a769-42e1-9202-1bc882daac94)
