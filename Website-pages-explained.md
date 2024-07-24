@@ -19,16 +19,17 @@ All pages and all of their components must be responsive. Every page has the sam
 ## 1. Home page/Index page
 From the get-go, the user should know who am I, what my profession is and how I can help them/why this site exists.
    * jumbotron section: contains name, image, profession and call to action button.
-     Upon pressing the button, the page's view should move to the bottom of the page, where the contact form is (1.)
+     Upon pressing the button, the page's view should move to the bottom of the page, where the projects are (1.)
+   * intorduction section: text next to image: what I do and why, what technologies I use, experience in the given field. Used technologies.
+   * qualifications section: text nex to image of me: this section is about my BSc degree.
+   * tech stack section: relevant technologies, and their descriptions. The user can click on a tech item and the description should expand.
    * projects section: this section hosts all relevant projects. Each project appears as a card, and contains the name of the project, a short
      description and an image. On clicking a card, the user is redirected to the page of the selected project.
    * contact form section: the user can send an email to me. The form contains a name field, an email field, a message field, "I'm not a
      robot checkbox", send button.
 
 ## 2. About (me) page
-   * intorduction section: text next to image: what I do and why, what technologies I use, experience in the given field. Used technologies.
-   * qualifications section: text nex to image of me: this section is about my BSc degree.
-   * tech stack section: relevant technologies, and their descriptions. The user can click on a tech item and the description should expand.
+
    
 ## 3. Individual project's page
    * name as text
