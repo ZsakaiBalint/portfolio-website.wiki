@@ -22,3 +22,7 @@ The footer contains the following data:
 
 ![footer](https://github.com/user-attachments/assets/85432d50-f6cb-4cd3-801f-0567ea0c700d)
 
+
+# Individual pages
+
+## 1. Home page/Index page
