@@ -1,7 +1,7 @@
 All pages and all of their components must be responsive. Every page has the same header and footer.
 
 # Header and footer
-* Header:
+* The header is a single nav bar with the following navigation options:
    * Home = redirects to the index page (1.)
    * About = redirects to about me page (2.)
    * Projects = redirects to index page - projects section (1.)
@@ -10,10 +10,10 @@ All pages and all of their components must be responsive. Every page has the sam
    * _For admins only_: create new blog post (appears as a new nav option) (5.)
    * Login/User button = redirects to the login page/user profile page (6. & 7.)
 
-* Footer: 
+* Footer
    * Contacts: email, phone number, linkedin
    * Thanking the user for visiting the website
-   * Newsletter subscription option
+   * Newsletter subscription option - includes a link to subscription
 
 # Individual pages
 ## 1. Home page/Index page
