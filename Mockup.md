@@ -3,7 +3,8 @@ This is the desktop mockup of the website. (mockup = more than a wireframe, less
 **IMPORTANT! This mockup is purely for outlining the website's structure. The final product will not look like this.**
 
 You can edit the wireframe and it's documentation together at [Figma](https://www.figma.com/design/NETvRabbEbTFXy5qDOnF5n/Wireframe?node-id=0-1&t=IsUKllX6H7Bi2hZ6-0)
-If you finished, download the pdf version of the project and paste it below.
+
+If you finished editing, download the PDF version of the project and paste it below.
 
 # Header and footer
 
