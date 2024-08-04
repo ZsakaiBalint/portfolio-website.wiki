@@ -61,7 +61,7 @@ This page's aim is presents me further to the user. This page consists of 4 sect
 
    * **My goals**                   => What I'm currently learning and what I want to achieve. 
 
-   
+
 ## 3. Individual project's page
 This page presents a selected project. It contains these sections:
 
@@ -83,8 +83,10 @@ This page presents a selected project. It contains these sections:
 
    * **\*Admin\* Delete project** buttom    => _For admins only!!!_ Deletes the current project. On pressing it, a modal appears that requires confirmation by the admin.
 
+
 ## 4. Blog page 
-Here I list all books/blog pages that I read and are about the industry, what I learned from them. Each blog post appears as a list item, that contains the name of the post, a thumbnail image and a short description. On clicking a blog post, the user is redirected to the page of the selected post.
+_For logged in users only!!!_ Here I list all books/blog pages that I read and are about the industry, what I learned from them. Each blog post appears as a list item, that contains the name of the post, a thumbnail image and a short description. On clicking a blog post, the user is redirected to the page of the selected post.
+
 
 ## 5. Individual blog post's page
 A blog post consists of these parts:
@@ -101,19 +103,28 @@ A blog post consists of these parts:
 
    * **\*Admin\* Delete blog post** buttom    => _For admins only!!!_ Deletes the current blog post. On pressing it, a modal appears that requires confirmation by the admin.
 
+
 ## 6. Login page
-This page is for seamless login without additional registration.
-   * two buttons as options: either login with google or facebook
-   * checkbox for legal apporvement of storing the user's name and email address
-   * _After login, the user is redirected to the home page, and the user's first name appears in the navbar instead of login.
-The login icon also changes to a user icon._
+This page incorporates seamless login procedure that requires no additional registration. After login, the user is redirected to the "Home" page, and the 'My profile' text appears in the navbar instead of login. The login icon next to this text also changes to a user icon.
+
+   * **Legal approvement** checkbox           => The user must accept it to log in. The site stores the user's name and email address
+
+   * **Login with Google** button             => Upon pressing it, a Google login modal shows up.
+   
+   * **Login with Facebook** button           => Upon pressing it, a Facebook login modal shows up.
+
+   * **Login with LinkedIn** button           => Upon pressing it, a LinkedIn login modal shows up.
+
 
 ## 7. User profile page
-Here the user can see their personal information and modify it. 
+_For logged in users only!!!_ Here the user can see their personal information and modify it. 
 
-   * full name in a text input
-   * email address in a text input
-   * checkbox for subscribing to my newsletter
-   * button for saving changes
-   * a button that deletes the user's profile from the database. _When clicking it, they are greeted with a confirmation modal:
-Are you sure you want to delete your profile?" -> yes / no / X_
+   * **Your name** as text input, can be modified
+
+   * **Your email address** as text, cannot be modified
+
+   * **Subscribe/unsubscribe to my newsletter** radio button
+
+   * **Save changes** button                      => Upon pressing this this button, the application updates the user's data.
+
+   * **Deletes profile** button                   => On pressing it, a modal appears that requires confirmation by the user.
