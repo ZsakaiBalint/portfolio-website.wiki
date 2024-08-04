@@ -7,19 +7,19 @@ Every individual page has the same header and footer.
 ## Header
 The header is a navbar with the following navigation options:
 
-   * **Home**                       => Redirects to the "Index" page.
+   * **Home**                                       => Redirects to the "Index" page.
 
-   * **About me**                   => Redirects to the "About" me page.
+   * **About me**                                   => Redirects to the "About" me page.
 
-   * **Projects**                   => Redirects to the "Index" page's 'projects section'.
+   * **Projects**                                   => Redirects to the "Index" page's 'projects section'.
 
-   * **\*Admin\* New project**      => _For admins only!!!_ Creates a new project.
+   * **\*Admin\* New project**                      => _For admins only!!!_ Creates a new project.
 
-   * **Blog**                       => Redirects to the "Blog" page.
+   * **Blog**                                       => Redirects to the "Blog" page.
 
-   * **\*Admin\* New post**         => _For admins only!!!_ Creates new blog post.
+   * **\*Admin\* New post**                         => _For admins only!!!_ Creates new blog post.
 
-   * **Register/My profile**        => If the user is _logged in_: redirects to the "Login" page.  If the user is _NOT logged in_: redirects to the "Profile" page.
+   * **Sign up and 'Login/My profile and Logout**   => The first two options show if the user is logged in. The latter two options show if the user is not logged in.
 
 ## Footer
 The footer consists of 3 sections:
