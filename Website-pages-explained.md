@@ -1,22 +1,29 @@
-All pages and all of their components must be responsive. Every page has the same header and footer.
+All pages and all of their components must be responsive.
 
 # Header and footer
-* The header is a single nav bar with the following navigation options:
-   * Home = redirects to the index page (1.)
-   * About = redirects to about me page (2.)
-   * Projects = redirects to index page - projects section (1.)
-   * _For admins only_: create new project (appears as a new nav option) (3.)
-   * Blog = redirects to the blog page (4.)
-   * _For admins only_: create new blog post (appears as a new nav option) (5.)
-   * Login/User button = redirects to the login page/user profile page (6. & 7.)
 
-* Footer
-   * Contacts: email, phone number, linkedin
-   * Thanking the user for visiting the website
-   * Newsletter subscription option - includes a link to subscription
+Every individual page has the same header and footer.
+
+## Header
+The header is a navbar with the following navigation options:
+
+   * **Home**                       => Redirects to the "Index" page.
+   * **About me**                   => Redirects to the "About" me page.
+   * **Projects**                   => Redirects to the "Index" page's 'projects section'.
+   * **\*Admin\* New project**      => _For admins only!!!_ Creates a new project.
+   * **Blog**                       => Redirects to the "Blog" page.
+   * **\*Admin\* New project**      => _For admins only!!!_: Creates new blog post.
+   * **Login/My profile**           => If the user is logged in: redirects to the "Login" page.
+                                       If the user is NOT logged in: redirects to the "Profile" page.
+
+## Footer
+The footer consists of 3 sections:
+   * Contacts:                          Email, phone number, link to my LinkedIn profile.
+   * Thank you section:                 Thanking the user for visiting my website.
+   * Newsletter:                        Includes a link that redirects to the "Profile" page's checkbox for subscribing to my newsletter.
 
 # Individual pages
-## 1. Home page/Index page
+## 1. Index page
 From the get-go, the user should know who am I, what my profession is and how I can help them/why this site exists.
    * jumbotron section: contains name, image, profession and call to action button.
      Upon pressing the button, the page's view should move to the bottom of the page, where the projects are (1.)
