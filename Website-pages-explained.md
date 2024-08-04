@@ -85,11 +85,11 @@ This page presents a selected project. It contains these sections:
 
 
 ## 4. Blog page 
-_For logged in users only!!!_ Here I list all books/blog pages that I read and are about the industry, what I learned from them. Each blog post appears as a list item, that contains the name of the post, a thumbnail image and a short description. On clicking a blog post, the user is redirected to the page of the selected post.
+_For logged in users only!!!_ Here I list all books/blog pages that I read and are about the industry, what I learned from them. Each blog post appears as a list item, that contains the name of the post, a thumbnail image and a short description. On clicking a blog post, the user is redirected to the page of the selected post. If the user is not logged in, a substitute text and a login button shows instead of this page's original content. The text explains that these are educational materials that take a lot of time to make and are valuable to me. Hence, logging in is required.  
 
 
 ## 5. Individual blog post's page
-_For logged in users only!!!_ A blog post consists of these parts:
+_For logged in users only!!!_ If the user is not logged in, a substitute text and a login button shows instead of this page's original content. The text explains that these are educational materials that take a lot of time to make and are valuable to me. Hence, logging in is required. A blog post consists of these parts:
 
    * **Name** of the blog post.
 
