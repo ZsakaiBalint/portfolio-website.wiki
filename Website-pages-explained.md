@@ -45,7 +45,7 @@ From the get-go, the user should know who am I, what my profession is and how I 
 
    * **Tech stack section**         => This section lists relevant technologies I use daily, and their descriptions. The descriptions are not shown by default. The user can click on a tech item and the description of that item should expand.
 
-   * **Projects section**           => This section hosts all of my projects. Each project appears as a card, and contains the name of the project, a short description and an image. On clicking a card, the user is redirected to the page of the selected project.
+   * **Projects section**           => This section hosts all of my projects. Each project appears as a card, that contains the name of the project, a short description and an image. On clicking a card, the user is redirected to the page of the selected project.
 
    * **Contact me section**         => The user can send an email to me by filling out this form. The form contains a 'name' field, an 'email' field, a 'message' field, 'captcha' as checkbox and a 'send' button. All fields are mandatory. Upon failed sending, the appropriate error messages should be shown under each text field and only the incorrect fields must be filled out again. Upon successful sending, a modal appears that informs the user of the successful sending. 
 
@@ -81,19 +81,25 @@ This page presents a selected project. It contains these sections:
 
    * **\*Admin\* Edit project** button      => _For admins only!!!_ Edit the current project. On pressing it, all fields become editable.
 
-   * **\*Admin\* Delete project** buttom    => _For admins only!!!_ Deletes the current project. On pressing it, a modal appears that requires confirmation of the admin.
+   * **\*Admin\* Delete project** buttom    => _For admins only!!!_ Deletes the current project. On pressing it, a modal appears that requires confirmation by the admin.
 
 ## 4. Blog page 
-Here I list all books/blog pages that I read and are about the industry, what I learned from them.
-Each blog post appears as a list item, and contains the name of the post, and a short description.
-_On clicking a blog post, the user is redirected to the page of the selected post._
+Here I list all books/blog pages that I read and are about the industry, what I learned from them. Each blog post appears as a list item, that contains the name of the post, a thumbnail image and a short description. On clicking a blog post, the user is redirected to the page of the selected post.
 
 ## 5. Individual blog post's page
-   * name of the blog post
-   * categories of the blog post
-   * content: text + images/videos
-   * back to all blog posts button
-   * _If the user is an admin, they can edit/delete the current blog post._
+A blog post consists of these parts:
+
+   * **Name** of the blog post.
+
+   * **Categories** of the blog post as colorful badges.
+
+   * **Content**                         => texts and images/embedded videos.
+
+   * **Back to all posts** button        => On clicking this button, the user is redirected to the "Blog" page.
+
+   * **\*Admin\* Edit blog post** button      => _For admins only!!!_ Edit the current blog post. On pressing it, all fields become editable.
+
+   * **\*Admin\* Delete blog post** buttom    => _For admins only!!!_ Deletes the current blog post. On pressing it, a modal appears that requires confirmation by the admin.
 
 ## 6. Login page
 This page is for seamless login without additional registration.
