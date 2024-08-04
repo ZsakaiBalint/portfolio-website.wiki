@@ -89,7 +89,7 @@ _For logged in users only!!!_ Here I list all books/blog pages that I read and a
 
 
 ## 5. Individual blog post's page
-A blog post consists of these parts:
+_For logged in users only!!!_ A blog post consists of these parts:
 
    * **Name** of the blog post.
 
