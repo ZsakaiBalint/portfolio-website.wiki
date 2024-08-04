@@ -2,6 +2,8 @@ This is the plan of the database.
 
 You can edit the database plan at [Figma](https://www.figma.com/design/rqbg7k3mDehAEhbKo0CJy9/database-plan?node-id=0-1&t=Z4c3YlpEtZEZmcGB-1)
 
+After you finished editing, download the PDF version and update the current one below.
+
 Additional informations:
 
 * Indexes: add indexes on frequently queried fields like email in the User table, and author_id in the Post and Project tables to improve query performance.
