@@ -105,7 +105,7 @@ A blog post consists of these parts:
 
 
 ## 6. Login page
-_For users that are not logged in!!!_ This page incorporates seamless login procedure that requires no additional registration. After login, the user is redirected to the "Home" page, and the 'My profile' text appears in the navbar instead of login. The login icon next to this text also changes to a user icon.
+_For users that are not logged in!!!_ This page incorporates seamless login procedure that requires no additional registration. After login, the user is redirected to the "Home" page, and the 'My profile' text appears in the navbar instead of 'Login'. The login icon next to this text also changes to a user icon.
 
    * **Legal approvement** checkbox           => The user must accept it to log in. The site stores the user's name and email address
 
