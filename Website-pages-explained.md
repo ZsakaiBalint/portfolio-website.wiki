@@ -8,34 +8,49 @@ Every individual page has the same header and footer.
 The header is a navbar with the following navigation options:
 
    * **Home**                       => Redirects to the "Index" page.
+
    * **About me**                   => Redirects to the "About" me page.
+
    * **Projects**                   => Redirects to the "Index" page's 'projects section'.
+
    * **\*Admin\* New project**      => _For admins only!!!_ Creates a new project.
+
    * **Blog**                       => Redirects to the "Blog" page.
+
    * **\*Admin\* New project**      => _For admins only!!!_: Creates new blog post.
-   * **Login/My profile**           => If the user is logged in: redirects to the "Login" page.
-                                       If the user is NOT logged in: redirects to the "Profile" page.
+
+   * **Login/My profile**           => If the user is _logged in_: redirects to the "Login" page.  If the user is _NOT logged in_: redirects to the "Profile" page.
 
 ## Footer
 The footer consists of 3 sections:
-   * Contacts:                          Email, phone number, link to my LinkedIn profile.
-   * Thank you section:                 Thanking the user for visiting my website.
-   * Newsletter:                        Includes a link that redirects to the "Profile" page's checkbox for subscribing to my newsletter.
+
+   * **Contacts**                   => Email, phone number, link to my LinkedIn profile.
+
+   * **Thank you section**          => Thanking the user for visiting my website.
+
+   * **Newsletter**                 => Includes a link that redirects to the "Profile" page's checkbox for subscribing to my newsletter.
+
+
 
 # Individual pages
-## 1. Index page
-From the get-go, the user should know who am I, what my profession is and how I can help them/why this site exists.
-   * jumbotron section: contains name, image, profession and call to action button.
-     Upon pressing the button, the page's view should move to the bottom of the page, where the projects are (1.)
-   * intorduction section: text next to image: what I do and why, what technologies I use, experience in the given field. Used technologies.
-   * qualifications section: text nex to image of me: this section is about my BSc degree.
-   * tech stack section: relevant technologies, and their descriptions. The user can click on a tech item and the description should expand.
-   * projects section: this section hosts all relevant projects. Each project appears as a card, and contains the name of the project, a short
-     description and an image. On clicking a card, the user is redirected to the page of the selected project.
-   * contact form section: the user can send an email to me. The form contains a name field, an email field, a message field, "I'm not a
-     robot checkbox", send button.
 
-## 2. About (me) page
+## 1. Index page
+From the get-go, the user should know who am I, what my profession is and how I can help them/why this site exists. The list of it's sections is as follows:
+
+   * **Jumbotron section**          => Contains my name, profile picture, profession and call to action button. Upon pressing the button, the page's view should move to the bottom of the page, where the projects are located.
+
+   * **Introduction section**       => This section is about what I do and why, what technologies I use, my experience in the given field, used technologies. It contains text next to an image of me coding.
+
+   * **Qualifications section**     => This section is about my BSc degree. It consists of text next to an image of me holding my diploma. 
+
+   * **Tech stack section**         => This section lists relevant technologies I use daily, and their descriptions. The descriptions are not shown by default. The user can click on a tech item and the description of that item should expand.
+
+   * **Projects section**           => This section hosts all of my projects. Each project appears as a card, and contains the name of the project, a short description and an image. On clicking a card, the user is redirected to the page of the selected project.
+
+   * **Contact me section**         => The user can send an email to me by filling out this form. The form contains a 'name' field, an 'email' field, a 'message' field, 'captcha' as checkbox and a 'send' button. All fields are mandatory. Upon failed sending, the appropriate error messages should be shown under each text field and only the incorrect fields must be filled out again. Upon successful sending, a modal appears that informs the user of the successful sending. 
+
+
+## 2. About me page
 
    
 ## 3. Individual project's page
