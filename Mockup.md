@@ -2,7 +2,7 @@ This is the desktop mockup of the website. (mockup = more than a wireframe, less
 
 **IMPORTANT! This mockup is purely for outlining the website's structure. The final product will not look like this.**
 
-You can edit it at: https://www.figma.com/design/NETvRabbEbTFXy5qDOnF5n/Wireframe?node-id=0-1&t=IsUKllX6H7Bi2hZ6-0
+You can edit the wireframe and it's documentation together at [Figma](https://www.figma.com/design/NETvRabbEbTFXy5qDOnF5n/Wireframe?node-id=0-1&t=IsUKllX6H7Bi2hZ6-0)
 
 # Header and footer
 
