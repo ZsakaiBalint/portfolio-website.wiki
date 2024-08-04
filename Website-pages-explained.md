@@ -17,7 +17,7 @@ The header is a navbar with the following navigation options:
 
    * **Blog**                       => Redirects to the "Blog" page.
 
-   * **\*Admin\* New project**      => _For admins only!!!_: Creates new blog post.
+   * **\*Admin\* New post**         => _For admins only!!!_ Creates new blog post.
 
    * **Login/My profile**           => If the user is _logged in_: redirects to the "Login" page.  If the user is _NOT logged in_: redirects to the "Profile" page.
 
@@ -51,24 +51,37 @@ From the get-go, the user should know who am I, what my profession is and how I 
 
 
 ## 2. About me page
-This page's aim is presents me further to the user. This page consists of 3 sections that have an image next to some text:
+This page's aim is presents me further to the user. This page consists of 4 sections that have an image next to some text:
 
    * **My background**              => Introduces my close family, former school experiences and how I got into programming.
 
    * **My experiences**             => Describes the hurdles of my career and how I overcame them.
 
+   * **My hobbies**                 => Lists my hobbies.
+
    * **My goals**                   => What I'm currently learning and what I want to achieve. 
 
    
 ## 3. Individual project's page
-   * name as text
-   * description as text
-   * images and videos of the project in work
-   * source code button = GitHub link
-   * documentation button = GitHub Wiki link
-   * try it yourself button = download link/link where the user can try it.
-   * back to all projects button. = _On clicking this button, the user is redirected to the index page - projects section._
-   * _If the user is logged in as an admin, they can edit the current project/delete it._
+This page presents a selected project. It contains these sections:
+
+   * **Name** of the project as text.
+
+   * **Long description** as text.
+
+   * **Images and videos** of the project in work.
+
+   * **Source code** button                 => The project's GitHub site link.
+
+   * **Documentation** button               => The project's GitHub Wiki link.
+
+   * **Try it yourself** button             => Download link/embedded content where the user can try the project.
+
+   * **Back to all projects** button        => On clicking this button, the user is redirected to the "Index" page's 'projects section'.
+
+   * **\*Admin\* Edit project** button      => _For admins only!!!_ Edit the current project. On pressing it, all fields become editable.
+
+   * **\*Admin\* Delete project** buttom    => _For admins only!!!_ Deletes the current project. On pressing it, a modal appears that requires confirmation of the admin.
 
 ## 4. Blog page 
 Here I list all books/blog pages that I read and are about the industry, what I learned from them.
