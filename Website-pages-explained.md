@@ -19,7 +19,7 @@ The header is a navbar with the following navigation options:
 
    * **\*Admin\* New post**                         => _For admins only!!!_ Creates new blog post.
 
-   * **Sign up and 'Login/My profile and Logout**   => The first two options show if the user is logged in. The latter two options show if the user is not logged in.
+   * **Sign up and Login/My profile and Logout**   => The first two options show if the user is logged in. The latter two options show if the user is not logged in.
 
 ## Footer
 The footer consists of 3 sections:
