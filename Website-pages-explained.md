@@ -19,16 +19,16 @@ The header is a navbar with the following navigation options:
 
    * **\*Admin\* New post**         => _For admins only!!!_ Creates new blog post.
 
-   * **Login/My profile**           => If the user is _logged in_: redirects to the "Login" page.  If the user is _NOT logged in_: redirects to the "Profile" page.
+   * **Register/My profile**        => If the user is _logged in_: redirects to the "Login" page.  If the user is _NOT logged in_: redirects to the "Profile" page.
 
 ## Footer
 The footer consists of 3 sections:
 
-   * **Contacts**                   => Email, phone number, link to my LinkedIn profile.
+   * **Contacts**                                => Email, phone number, link to my LinkedIn profile.
 
-   * **Thank you section**          => Thanking the user for visiting my website.
+   * **Terms of Service and Privacy Policy**     => These documents outline the rules for using this site and inform users how their data will be used and protected.
 
-   * **Newsletter**                 => Includes a link that redirects to the "Profile" page's checkbox for subscribing to my newsletter.
+   * **Newsletter**                              => Includes a link that redirects to the "Profile" page's checkbox for subscribing to my newsletter.
 
 
 
@@ -104,19 +104,31 @@ _For logged in users only!!!_ If the user is not logged in, a substitute text an
    * **\*Admin\* Delete blog post** buttom    => _For admins only!!!_ Deletes the current blog post. On pressing it, a modal appears that requires confirmation by the admin.
 
 
-## 6. Login page
-_For users that are not logged in!!!_ This page incorporates seamless login procedure that requires no additional registration. After login, the user is redirected to the "Home" page, and the 'My profile' text appears in the navbar instead of 'Login'. The login icon next to this text also changes to a user icon.
+## 6. Sign up page
+_For users that are not logged in!!!_ This page incorporates the registration procedure. Upon failed registration, the appropriate error messages should be shown under each text field and only the incorrect fields must be filled out again. After registration, the user is logged in automatically with their freshly created user profile. The user is redirected to the "Home" page, and the 'My profile' and 'Logout' options appear instead of 'Sign up' and 'Login' options. A modal also appears that confirms the successful signup.
+
+   * **name** input field
+   
+   * **email** input field
+
+   * **password** field
 
    * **Legal approvement** checkbox           => The user must accept it to log in. The site stores the user's name and email address
+ 
+   * **Subscribe to newsletter** checkbox     => This checkbox is optional.
 
-   * **Login with Google** button             => Upon pressing it, a Google login modal shows up.
-   
-   * **Login with Facebook** button           => Upon pressing it, a Facebook login modal shows up.
+   * **Sign up** button                       => Upon pressing it, the registration process is completed.
 
-   * **Login with LinkedIn** button           => Upon pressing it, a LinkedIn login modal shows up.
+## 7. Login page
+_For users that are not logged in!!!_ This page incorporates the login procedure. Upon failed login, a "Wrong credentials" text appears. After login, user is redirected to the "Home" page, and the 'My profile' and 'Logout' options appear instead of 'Sign up' and 'Login' options. A modal also appears that confirms the successful login.
 
+   * **name/email** input field
 
-## 7. User profile page
+   * **password** field
+
+   * **Login** button                       => Upon pressing it, the login process is completed.
+
+## 8. User profile page
 _For logged in users only!!!_ Here the user can see their personal information and modify it. 
 
    * **Your name** as text input, can be modified
