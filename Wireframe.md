@@ -4,5 +4,6 @@ You can edit the wireframe and it's documentation together at [Figma](https://ww
 
 After you finished editing, download the PNG version and update the current one below.
 
-![header](https://github.com/user-attachments/assets/bbe9bd9d-543d-406b-b0a2-ee010ac3ea3f)
+![Wireframe](https://github.com/user-attachments/assets/739a55e1-b00c-4422-bb3e-6784dbd5f103)
+
 
