@@ -6,7 +6,8 @@ After you finished editing, download the PNG version of the wireframe and upload
 
 # 1. Index page [ => edit here](https://drive.google.com/file/d/10AOn83xuYPK-WSTa0JZdxEzEUSwMvWro/view?usp=sharing)
 
-![index-wireframe drawio](https://github.com/user-attachments/assets/b3442c5e-1b33-452b-8176-fb3f7f48ca21)
+![index-wireframe drawio](https://github.com/user-attachments/assets/f163e895-ae5d-44fa-885f-2fae7d9db477)
+
 
 
 
