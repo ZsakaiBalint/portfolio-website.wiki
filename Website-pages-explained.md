@@ -31,7 +31,7 @@ The footer consists of 3 sections:
 
    * **Terms of Service and Privacy Policy**     => These documents outline the rules for using this site and inform users how their data will be used and protected.
 
-   * **Newsletter**                              => Includes a link that redirects to the "Profile" page's checkbox for subscribing to my newsletter.
+   * **Newsletter**                              => Includes a link that allows the user to subscribe to my newsletter. If the user is not logged in, the link takes them to the registration page first.
 
 
 
