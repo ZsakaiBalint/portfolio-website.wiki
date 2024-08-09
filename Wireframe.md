@@ -1,6 +1,6 @@
 This is the desktop wireframe of the website.
 
-You can edit the wireframe by clicking a link next to a page's name.
+You can edit each page's wireframe separately by clicking a link next to the page's name.
 
 After you finished editing, download the PNG version and update the current one below.
 
