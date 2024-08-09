@@ -6,8 +6,7 @@ Every individual page has the same header and footer.
 
 ## Header
 
-### Primary header
-The primary header is a navbar that is located on top of the page. It has the following navigation options:
+The header is a navbar that is located on top of the page. It has the following navigation options:
 
    * **Home**                                       => Redirects to the "Index" page.
 
@@ -21,13 +20,10 @@ The primary header is a navbar that is located on top of the page. It has the fo
 
    * **\*Admin\* New post**                         => _For admins only!!!_ Creates new blog post.
 
+   * **Language changer**                           => Change site language between english and hungarian.
+
    * **Sign up and Login/My profile and Logout**    => The first two options show if the user is logged in. The latter two options show if the user is not logged in.
 
-### Secondary header
-The secondary header is located under the primary header. It contains general setting.
-
-   * **Language**                                   => Change the language of the website.
- 
 ## Footer
 The footer consists of 3 sections:
 
