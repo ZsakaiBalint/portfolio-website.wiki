@@ -40,7 +40,7 @@ The footer consists of 3 sections:
 ## 1. Index page
 From the get-go, the user should know who am I, what my profession is and how I can help them/why this site exists. The list of it's sections is as follows:
 
-   * **Jumbotron section**          => Contains my name, profile picture, profession and call to action button. Upon pressing the button, the page's view should move to the bottom of the page, where the projects are located.
+   * **Jumbotron section**          => Contains my name, profile picture, profession and two call to action buttons: move to projects and download CV. If download CV is clicked, a modal appears that asks if they want to download it in english or hungarian.
 
    * **Introduction section**       => This section is about what I do and why, what technologies I use, my experience in the given field, used technologies. It contains text next to an image of me coding.
 
