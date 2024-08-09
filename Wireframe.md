@@ -4,7 +4,7 @@ You can edit the wireframe by clicking a link next to a page's name.
 
 After you finished editing, download the PNG version and update the current one below.
 
-# 1. Index page
+# 1. Index page [ => edit here](https://drive.google.com/file/d/10AOn83xuYPK-WSTa0JZdxEzEUSwMvWro/view?usp=sharing)
 
 ![index-wireframe drawio](https://github.com/user-attachments/assets/56c55ea5-e6d5-447a-b7e1-8c560eae24b0)
 
