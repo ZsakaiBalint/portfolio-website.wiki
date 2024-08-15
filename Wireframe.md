@@ -10,6 +10,9 @@ After you finished editing, download the PNG version of the wireframe and upload
 
 # 2. About me page [ => edit here](https://drive.google.com/file/d/1dSUIciHuF-mJTcsYw_frcWm6HaW27Cny/view?usp=sharing)
 
+![about_me-wireframe drawio](https://github.com/user-attachments/assets/1efc9b12-416f-4054-be47-4c754ecb9f2f)
+
+# 3. Individual project's page [ => edit here]()
 
 
 
