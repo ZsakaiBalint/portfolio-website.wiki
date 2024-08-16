@@ -14,5 +14,6 @@ After you finished editing, download the PNG version of the wireframe and upload
 
 # 3. Individual project's page [ => edit here](https://drive.google.com/file/d/1DOHkLj7wadAm6I-YyfGncLgZKdAXju1X/view?usp=sharing)
 
+![project-wireframe drawio](https://github.com/user-attachments/assets/a5c754fb-3d63-4ddd-9026-d60727dec1fd)
 
 
