@@ -16,4 +16,9 @@ After you finished editing, download the PNG version of the wireframe and upload
 
 ![project-wireframe drawio](https://github.com/user-attachments/assets/a5c754fb-3d63-4ddd-9026-d60727dec1fd)
 
+# 4. Blog page [ => edit here](https://drive.google.com/file/d/1lFlcdlQxP88QKPYDwvQJTcuSqONEBM8-/view?usp=sharing)
+
+![blog-wireframe drawio](https://github.com/user-attachments/assets/66adb169-9c24-44b5-bc3e-5370fe63a38e)
+
+
 
