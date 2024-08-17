@@ -1,1 +1,0 @@
-This is the mockup of the website. It contains some details on how the website will actually look like.
