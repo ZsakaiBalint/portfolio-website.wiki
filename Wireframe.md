@@ -28,3 +28,16 @@ After you finished editing, download the PNG version of the wireframe and upload
 # 5. Individual blog post's page [ => edit here](https://drive.google.com/file/d/1s3EdIX6M9HwEPJSDujW6GWD8T1YKc_ZC/view?usp=sharing)
 
 ![blog_post-wireframe drawio](https://github.com/user-attachments/assets/1c481a4b-5cc6-4d09-838f-7e99c4f832a5)
+
+
+# 6. Sign up page [ => edit here](https://drive.google.com/file/d/1N0oiUKPgCLe4P_4vkYYjZS6OhP-SKfDE/view?usp=sharing)
+
+![sign_up-wireframe drawio](https://github.com/user-attachments/assets/3e74ecdd-086b-463d-987f-e2821704436c)
+
+
+# 7. Login page [ => edit here](https://drive.google.com/file/d/14TBniSJeh9CLFFf6tOCAwRt5-ZqzBIRW/view?usp=sharing)
+
+![login-wireframe drawio](https://github.com/user-attachments/assets/7633395d-7b14-4f9f-af52-94d2bed8fd87)
+
+
+
