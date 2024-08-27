@@ -1,4 +1,4 @@
-* Unit tests
+# Unit tests 
 
   * Header
 
@@ -41,4 +41,8 @@
       2. Both fields are mandatory
       3. Only registered users can log in
 
-* Integration tests
+# Integration tests
+
+   1. When the admin creates a new project, it appears on the index page
+   2. When the admin deletes an existing project, it is not shown on the index page
+   
