@@ -88,7 +88,9 @@ This page presents a selected project. It contains these sections:
 
 
 ## 4. New project page
-_!!!For admins only!!!_ Using this page, the admin can create and publish new projects. This page is a form, with the following parts:
+_!!!For admins only!!!_ 
+
+Using this page, the admin can create and publish new projects. This page is a form, with the following parts:
 
    * **Project name** as text.
 
@@ -110,7 +112,7 @@ _!!!For admins only!!!_ Using this page, the admin can create and publish new pr
 
 
 ## 5. Login page
-This page incorporates the login procedure. There is only one user profile, which is an admin. The only purpose of the login is to authenticate the admin to perform tasks in the CMS system. This page is hidden, meaning there is no login button on the website. Upon failed login, a "Wrong credentials" text appears. After login a modal appears that confirms the successful login.
+This page incorporates the login procedure. There is only one user profile, which is an admin. The only purpose of the login is to authenticate the admin to perform tasks in the CMS system. This page is hidden, meaning there is no login button on the website that leads here. Upon failed login, a "Wrong credentials" text appears. After login a modal appears that confirms the successful login.
 
    * **name/email** input field
 
