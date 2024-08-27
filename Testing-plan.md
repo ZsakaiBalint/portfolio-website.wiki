@@ -44,6 +44,8 @@
 # Integration tests
 
    1. When the admin creates a new project, it appears on the index page
-   2. When the admin deletes an existing project, it is not shown on the index page
+   2. All projects are shown correctly, that are in the database
+   3. When the admin modifies an existing project, the modifications are shown on the index page
+   4. When the admin deletes an existing project, it is not shown on the index page
    
 ## End-to-end tests
