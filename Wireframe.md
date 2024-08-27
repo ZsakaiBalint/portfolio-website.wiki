@@ -17,7 +17,7 @@ After you finished editing, download the PNG version of the wireframe and upload
 
 # 3. Individual project's page [ => edit here](https://drive.google.com/file/d/1DOHkLj7wadAm6I-YyfGncLgZKdAXju1X/view?usp=sharing)
 
-![project-wireframe drawio](https://github.com/user-attachments/assets/9759966f-fee2-4dce-b880-9276b22779fc)
+![project-wireframe drawio](https://github.com/user-attachments/assets/b22dd738-7718-4f1d-926f-8db53f9df298)
 
 
 # 4. Login page [ => edit here](https://drive.google.com/file/d/14TBniSJeh9CLFFf6tOCAwRt5-ZqzBIRW/view?usp=sharing)
