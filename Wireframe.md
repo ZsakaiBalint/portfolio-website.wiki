@@ -22,4 +22,4 @@ After you finished editing, download the PNG version of the wireframe and upload
 
 # 4. Login page [ => edit here](https://drive.google.com/file/d/14TBniSJeh9CLFFf6tOCAwRt5-ZqzBIRW/view?usp=sharing)
 
-![login-wireframe drawio](https://github.com/user-attachments/assets/7633395d-7b14-4f9f-af52-94d2bed8fd87)
+![login-wireframe drawio](https://github.com/user-attachments/assets/6b0695a9-4344-4a52-9309-0ee696ef959e)
