@@ -46,3 +46,4 @@
    1. When the admin creates a new project, it appears on the index page
    2. When the admin deletes an existing project, it is not shown on the index page
    
+## End-to-end tests
