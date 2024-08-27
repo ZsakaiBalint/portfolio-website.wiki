@@ -1,5 +1,14 @@
 * Unit tests
 
+  * Header
+
+      1. The language selector works properly 
+      2. The 'new project' option is only available to admins
+
+  * Footer
+
+      1. The 'Terms of service' and 'Privacy policy' links open the appropriate pdf files in a new tab 
+
   * Index page
 
       1. Ensure that the index page loads correctly (HTTP reponse: 200 OK)
@@ -7,7 +16,6 @@
       3. The CV can be downloaded by pressing the Download CV button
       4. The language selector works properly 
       5. The form works properly . all fields are mandatory
-      6. The 'Terms of service' and 'Privacy policy' links open the appropriate pdf files in a new tab 
    
    * About me page
 
