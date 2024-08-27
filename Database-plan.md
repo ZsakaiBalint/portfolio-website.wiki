@@ -8,9 +8,9 @@ Additional informations:
 
 * Indexes: add indexes on frequently queried fields like email in the User table, and author_id in the Post and Project tables to improve query performance.
 
-* Constraints: implement necessary constraints to maintain data integrity, such as UNIQUE for email in the User table.
+* Constraints: implement necessary constraints to maintain data integrity, such as UNIQUE for username in the User table.
 
 * Optional Fields: If we have optional fields, make sure to handle NULL values appropriately.
 
-![database_plan](https://github.com/user-attachments/assets/31283d64-55cb-42b7-bb8a-9c4996b1ea95)
+![database plan](https://github.com/user-attachments/assets/befee7bc-401f-4674-9de8-9e07c7c8c8c0)
 
