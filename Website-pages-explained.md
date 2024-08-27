@@ -2,7 +2,7 @@ All pages and all of their components must be responsive.
 
 # Header and footer
 
-Every individual page has the same header and footer.
+Every individual page has the same header and footer. The 'login' page has no header or footer. The 'new project' page has only a header.
 
 ## Header
 
@@ -87,7 +87,29 @@ This page presents a selected project. It contains these sections:
    * **\*Admin\* Delete project** buttom    => _For admins only!!!_ Deletes the current project. On pressing it, a modal appears that requires confirmation by the admin.
 
 
-## 4. Login page
+## 4. New project page
+_!!!For admins only!!!_ Using this page, the admin can create and publish new projects. This page is a form, with the following parts:
+
+   * **Project name** as text.
+
+   * **Demo link** as text. (users can try the project using this link)
+
+   * **Source code link** as text.
+
+   * **Documentation link** as text.
+
+   * **Description** as text.
+
+   * **Upload images** section              => The admin can add new images and view/delete already uploaded ones. The first image is the thumbnail.
+
+   * **Upload videos** section              => The admin can add new videos and view/delete already uploaded ones.
+
+   * **Publish project** button.
+
+   * **Discard project** button.            => By pressing it, the admin is sent back to the index page's projects section.
+
+
+## 5. Login page
 This page incorporates the login procedure. There is only one user profile, which is an admin. The only purpose of the login is to authenticate the admin to perform tasks in the CMS system. This page is hidden, meaning there is no login button on the website. Upon failed login, a "Wrong credentials" text appears. After login a modal appears that confirms the successful login.
 
    * **name/email** input field
