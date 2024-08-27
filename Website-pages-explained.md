@@ -50,7 +50,7 @@ From the get-go, the user should know who am I, what my profession is and how I 
 
    * **Projects section**           => This section hosts all of my projects. Each project appears as a card, that contains the name of the project, a short description and an image. On clicking a card, the user is redirected to the page of the selected project.
 
-   * **Contact me section**         => The user can send an email to me by filling out this form. The form contains a 'name' field, an 'email' field, a 'message' field, 'captcha' as checkbox and a 'send' button. All fields are mandatory. Upon failed sending, the appropriate error messages should be shown under each text field and only the incorrect fields must be filled out again. Upon successful sending, a modal appears that informs the user of the successful sending. 
+   * **Contact me section**         => The user can send an email to me by filling out this form. The form contains a 'name' field, an 'email' field, a 'message' field, 'captcha' and a 'send' button. All fields are mandatory. Upon failed sending, the appropriate error messages should be shown under each text field and only the incorrect fields must be filled out again. Upon successful sending, a modal appears that informs the user of the successful sending. There is no need for the user to login in order to send a message.
 
 
 ## 2. About me page
@@ -87,68 +87,11 @@ This page presents a selected project. It contains these sections:
    * **\*Admin\* Delete project** buttom    => _For admins only!!!_ Deletes the current project. On pressing it, a modal appears that requires confirmation by the admin.
 
 
-## 4. Blog page 
-_For logged in users only!!!_ Here I list all books/blog pages that I read and are about the programming industry, what I learned from them. 
-Each blog post appears as a list item, that contains the following parts:
-
-   * **Name of the post** string 
-
-   * **Thumbnail** image 
-
-   * **Short description** string
-
-On clicking a blog post, the user is redirected to the page of the selected post. If the user is not logged in, a substitute text and a login button shows instead of this page's original content. The text explains that these are educational materials that take a lot of time to make and are valuable to me. Hence, logging in is required.  
-
-
-## 5. Individual blog post's page
-_For logged in users only!!!_ If the user is not logged in, a substitute text and a login button shows instead of this page's original content. The text explains that these are educational materials that take a lot of time to make and are valuable to me. Hence, logging in is required. A blog post consists of these parts:
-
-   * **Name** of the blog post.
-
-   * **Categories** of the blog post as colorful badges => Original/Cited & The content of the blog post like PHP/Laravel/Symfony
-
-   * **Content**                                        => texts and images/embedded videos.
-
-   * **Back to all posts** button                       => On clicking this button, the user is redirected to the "Blog" page.
-
-   * **\*Admin\* Edit blog post** button                => _For admins only!!!_ Edit the current blog post. On pressing it, all fields become editable.
-
-   * **\*Admin\* Delete blog post** buttom              => _For admins only!!!_ Deletes the current blog post. On pressing it, a modal appears that requires confirmation by the admin.
-
-
-## 6. Sign up page
-_For users that are not logged in!!!_ This page incorporates the registration procedure. Upon failed registration, the appropriate error messages should be shown under each text field and only the incorrect fields must be filled out again. After registration, the user is logged in automatically with their freshly created user profile. The user is redirected to the "Home" page, and the 'My profile' and 'Logout' options appear instead of 'Sign up' and 'Login' options. A modal also appears that confirms the successful signup.
-
-   * **name** input field
-   
-   * **email** input field
-
-   * **password** field
-
-   * **Legal approvement** checkbox           => The user must accept it to log in. The site stores the user's name and email address
- 
-   * **Subscribe to newsletter** checkbox     => This checkbox is optional.
-
-   * **Sign up** button                       => Upon pressing it, the registration process is completed.
-
-## 7. Login page
-_For users that are not logged in!!!_ This page incorporates the login procedure. Upon failed login, a "Wrong credentials" text appears. After login, user is redirected to the "Home" page, and the 'My profile' and 'Logout' options appear instead of 'Sign up' and 'Login' options. A modal also appears that confirms the successful login.
+## 4. Login page
+This page incorporates the login procedure. There is only one user profile, which is an admin. The only purpose of the login is to authenticate the admin to perform tasks in the CMS system. This page is hidden, meaning there is no login button on the website. Upon failed login, a "Wrong credentials" text appears. After login a modal appears that confirms the successful login.
 
    * **name/email** input field
 
    * **password** field
 
    * **Login** button                       => Upon pressing it, the login process is completed.
-
-## 8. User profile page
-_For logged in users only!!!_ Here the user can see their personal information and modify it. 
-
-   * **Your name** as text input, can be modified
-
-   * **Your email address** as text, cannot be modified
-
-   * **Subscribe/unsubscribe to my newsletter** radio button
-
-   * **Save changes** button                      => Upon pressing this this button, the application updates the user's data.
-
-   * **Deletes profile** button                   => On pressing it, a modal appears that requires confirmation by the user.
