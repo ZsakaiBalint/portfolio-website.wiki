@@ -16,13 +16,7 @@ The header is a navbar that is located on top of the page. It has the following 
 
    * **\*Admin\* New project**                      => _For admins only!!!_ Creates a new project.
 
-   * **Blog**                                       => Redirects to the "Blog" page.
-
-   * **\*Admin\* New post**                         => _For admins only!!!_ Creates new blog post.
-
    * **Language selector**                          => Change site's language between english and hungarian.
-
-   * **Sign up and Login/My profile and Logout**    => The first two options show if the user is logged in. The latter two options show if the user is not logged in.
 
 ## Footer
 The footer consists of 3 sections:
