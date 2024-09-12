@@ -54,13 +54,13 @@ From the get-go, the user should know who am I, what my profession is and how I 
 
 
 ## 2. About me page
-This page's aim is presents me further to the user. This page consists of 4 sections that have an image next to some text:
+This page's aim is presents me further to the user. This page aims to introduce me with the following key points:
 
-   * **My background**              => Introduces my close family, former school experiences and how I got into programming.
+   * **My background**              => Introduces my former school experiences and how I got into programming.
 
    * **My experiences**             => Describes the hurdles of my career and how I overcame them.
 
-   * **My hobbies**                 => Lists my hobbies.
+   * **My hobbies**                 => Briefly lists my hobbies.
 
    * **My goals**                   => What I'm currently learning and what I want to achieve. 
 
