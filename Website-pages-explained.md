@@ -54,7 +54,7 @@ From the get-go, the user should know who am I, what my profession is and how I 
 
 
 ## 2. About me page
-This page's aim is presents me further to the user. This page aims to introduce me with the following key points:
+This page's aim is presents me further to the user. This page aims to introduce me through the following key points:
 
    * **My background**              => Introduces my former school experiences and how I got into programming.
 
@@ -68,19 +68,17 @@ This page's aim is presents me further to the user. This page aims to introduce 
 ## 3. Individual project's page
 This page presents a selected project. It contains these sections:
 
+   * **Back to all projects** button        => On clicking this button, the user is redirected to the "Index" page's 'projects section'.
+
    * **Name** of the project as text.
 
-   * **Long description** as text.
-
-   * **Images and videos** of the project in work.
+   * **Demo** as embedded iframe (the user can try out the project).
 
    * **Source code** button                 => The project's GitHub site link.
 
    * **Documentation** button               => The project's GitHub Wiki link.
 
-   * **Try it yourself** button             => Download link/embedded content where the user can try the project.
-
-   * **Back to all projects** button        => On clicking this button, the user is redirected to the "Index" page's 'projects section'.
+   * **Gallery** that consists of images and videos.
 
    * **\*Admin\* Edit project** button      => _For admins only!!!_ Edit the current project. On pressing it, all fields become editable.
 
@@ -102,11 +100,9 @@ Using this page, the admin can create and publish new projects. This page is a f
 
    * **Description** as text.
 
-   * **Upload images** section              => The admin can add new images and view/delete already uploaded ones. The first image is the thumbnail.
+   * **Upload images/vieos** section        => gallery.
 
-   * **Upload videos** section              => The admin can add new videos and view/delete already uploaded ones.
-
-   * **Publish project** button.
+   * **Publish project** button             => saves the project.
 
    * **Discard project** button.            => By pressing it, the admin is sent back to the index page's projects section.
 
