@@ -12,5 +12,5 @@ Additional informations:
 
 * Optional Fields: If we have optional fields, make sure to handle NULL values appropriately.
 
-![database plan](https://github.com/user-attachments/assets/286408b9-40ea-4b37-bb94-0d49176f328c)
+![database plan](https://github.com/user-attachments/assets/f29e2880-f677-4ba0-88ce-18df9a397a81)
 
